@@ -4,8 +4,6 @@
 
 ### Um livro botânico digital para descobrir, registrar e cultivar o encanto das flores.
 
-<p><em>“Cada flor guarda uma história, e cada história merece ser preservada.”</em></p>
-
 ![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -263,11 +261,3 @@ npm run dev
 O Sakurami Flowers é um projeto desenvolvido com o propósito de aplicar conhecimentos de desenvolvimento web, banco de dados e organização de aplicações utilizando Laravel.
 
 A construção do sistema também representa uma oportunidade de explorar a relação entre tecnologia, criatividade e natureza, transformando a ideia de um livro botânico em uma experiência digital.
-
-<div align="center">
-
-**Feito com dedicação e carinho por Luma Silva.** 🌷
-
-*Sakurami Flowers — onde cada flor tem seu espaço.*
-
-</div>
