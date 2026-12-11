@@ -1,58 +1,273 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+ <div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# 🌸 Sakurami Flowers
 
-## About Laravel
+### Um livro botânico digital para descobrir, registrar e cultivar o encanto das flores.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p><em>“Cada flor guarda uma história, e cada história merece ser preservada.”</em></p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-dc8b9b?style=flat-square)
+![Projeto](https://img.shields.io/badge/Projeto-Acadêmico-60464b?style=flat-square)
 
-## Learning Laravel
+</div>
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ✿ Sobre o projeto
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+O **Sakurami Flowers** é uma aplicação web desenvolvida com Laravel, idealizada como um livro botânico digital.
 
-## Agentic Development
+A proposta é proporcionar um espaço onde os usuários possam explorar diferentes espécies de flores, conhecer suas características e construir sua própria coleção botânica.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+Mais do que um catálogo, o Sakurami busca oferecer uma experiência delicada e organizada, unindo tecnologia, natureza e criatividade em um ambiente de identidade visual floral.
 
-```bash
-composer require laravel/boost --dev
+## 🌷 Funcionalidades
 
-php artisan boost:install
+- **Página inicial:** apresentação do projeto e de sua proposta.
+- **Jardim:** espaço público para explorar as flores cadastradas.
+- **Detalhes das flores:** página individual com informações sobre cada espécie.
+- **Meu jardim:** espaço pessoal para cadastrar e organizar flores.
+- **Cadastro de flores:** formulário para adicionar novas espécies e suas informações.
+- **Perfil do usuário:** área para visualizar e personalizar informações da conta.
+- **Autenticação:** sistema de cadastro e login.
+- **Painel administrativo:** área destinada ao gerenciamento da aplicação.
+
+## 🪻 Tecnologias utilizadas
+
+| Tecnologia | Utilização |
+|---|---|
+| PHP 8.4 | Linguagem de programação |
+| Laravel 12 | Framework principal |
+| MySQL | Banco de dados |
+| Blade | Sistema de templates |
+| HTML5 | Estrutura das páginas |
+| CSS3 | Estilização e identidade visual |
+| JavaScript | Interatividade |
+| Vite | Gerenciamento dos recursos front-end |
+
+## 🌿 Estrutura do projeto
+
+O projeto segue a arquitetura MVC (Model-View-Controller), organizada em três partes principais:
+
+- **Models:** responsáveis pela representação e interação com os dados.
+- **Views:** responsáveis pela interface apresentada ao usuário.
+- **Controllers:** responsáveis pelas regras de negócio e pelo processamento das requisições.
+
+Também utiliza rotas, migrations, middlewares e arquivos de configuração próprios do Laravel.
+
+---
+
+## 💻 Instalação e execução
+
+Para executar o Sakurami Flowers localmente, siga as instruções correspondentes ao seu sistema operacional.
+
+### Pré-requisitos
+
+Antes de começar, é necessário ter:
+
+- PHP 8.4 ou superior, com as extensões necessárias para Laravel.
+- Composer.
+- Node.js e NPM.
+- MySQL.
+- Git.
+
+No Windows, o XAMPP pode ser utilizado para disponibilizar o Apache e o MySQL.
+
+### 🪟 Windows — PowerShell
+
+**1. Clone o repositório:**
+
+```powershell
+git clone https://github.com/luma0012/Sakurami_flowers.git
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+**2. Acesse a pasta do projeto:**
 
-## Contributing
+```powershell
+cd Sakurami_flowers
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+**3. Instale as dependências:**
 
-## Code of Conduct
+```powershell
+composer install
+npm install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**4. Configure o arquivo de ambiente:**
 
-## Security Vulnerabilities
+```powershell
+Copy-Item .env.example .env
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**5. Gere a chave da aplicação:**
 
-## License
+```powershell
+php artisan key:generate
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+**6. Configure o banco de dados:**
+
+Crie um banco de dados MySQL e atualize as informações no arquivo `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=sakurami_flowers
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Os valores de usuário e senha devem corresponder à configuração do MySQL instalado.
+
+**7. Execute as migrations:**
+
+```powershell
+php artisan migrate
+```
+
+**8. Crie o link de armazenamento:**
+
+```powershell
+php artisan storage:link
+```
+
+**9. Compile os arquivos front-end:**
+
+```powershell
+npm.cmd run build
+```
+
+**10. Inicie o servidor:**
+
+```powershell
+php artisan serve
+```
+
+Acesse no navegador:
+
+`http://127.0.0.1:8000`
+
+Para trabalhar com o Vite em modo de desenvolvimento, abra outro terminal na pasta do projeto e execute:
+
+```powershell
+npm.cmd run dev
+```
+
+### 🐧 Linux — Terminal
+
+**1. Clone o repositório:**
+
+```bash
+git clone https://github.com/luma0012/Sakurami_flowers.git
+```
+
+**2. Acesse a pasta do projeto:**
+
+```bash
+cd Sakurami_flowers
+```
+
+**3. Instale as dependências:**
+
+```bash
+composer install
+npm install
+```
+
+**4. Configure o arquivo de ambiente:**
+
+```bash
+cp .env.example .env
+```
+
+**5. Gere a chave da aplicação:**
+
+```bash
+php artisan key:generate
+```
+
+**6. Configure o banco de dados:**
+
+Crie um banco de dados MySQL e atualize as informações no arquivo `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=sakurami_flowers
+DB_USERNAME=seu_usuario
+DB_PASSWORD=sua_senha
+```
+
+Substitua os dados de exemplo pelas credenciais do seu MySQL.
+
+**7. Execute as migrations:**
+
+```bash
+php artisan migrate
+```
+
+**8. Crie o link de armazenamento:**
+
+```bash
+php artisan storage:link
+```
+
+**9. Ajuste as permissões das pastas necessárias:**
+
+```bash
+chmod -R 775 storage bootstrap/cache
+```
+
+**10. Compile os arquivos front-end:**
+
+```bash
+npm run build
+```
+
+**11. Inicie o servidor:**
+
+```bash
+php artisan serve
+```
+
+Acesse no navegador:
+
+`http://127.0.0.1:8000`
+
+Para trabalhar com o Vite em modo de desenvolvimento, abra outro terminal e execute:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌺 Identificação da desenvolvedora
+
+| Informação | Identificação |
+|---|---|
+| Desenvolvedora | **Luma Silva** |
+| Número | **31** |
+| Projeto | Sakurami Flowers |
+| Repositório | [Sakurami Flowers — GitHub](https://github.com/luma0012/Sakurami_flowers) |
+
+## 🌸 Considerações finais
+
+O Sakurami Flowers é um projeto desenvolvido com o propósito de aplicar conhecimentos de desenvolvimento web, banco de dados e organização de aplicações utilizando Laravel.
+
+A construção do sistema também representa uma oportunidade de explorar a relação entre tecnologia, criatividade e natureza, transformando a ideia de um livro botânico em uma experiência digital.
+
+<div align="center">
+
+**Feito com dedicação e carinho por Luma Silva.** 🌷
+
+*Sakurami Flowers — onde cada flor tem seu espaço.*
+
+</div>
