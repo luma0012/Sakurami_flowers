@@ -1,6 +1,6 @@
- <div align="center">
-
 # 🌸 Sakurami Flowers
+
+<div align="center">
 
 ### Um livro botânico digital para descobrir, registrar e cultivar o encanto das flores.
 
@@ -26,9 +26,9 @@ Mais do que um catálogo, o Sakurami busca oferecer uma experiência delicada e 
 ## 🌷 Funcionalidades
 
 - **Página inicial:** apresentação do projeto e de sua proposta.
-- **Jardim:** espaço público para explorar as flores cadastradas.
-- **Detalhes das flores:** página individual com informações sobre cada espécie.
-- **Meu jardim:** espaço pessoal para cadastrar e organizar flores.
+- **Jardim da Comunidade:** espaço público para explorar as flores cadastradas.
+- **Detalhes das flores:** páginas individuais com informações sobre cada espécie.
+- **Meu Jardim:** espaço pessoal para cadastrar e organizar flores.
 - **Cadastro de flores:** formulário para adicionar novas espécies e suas informações.
 - **Perfil do usuário:** área para visualizar e personalizar informações da conta.
 - **Autenticação:** sistema de cadastro e login.
@@ -36,20 +36,18 @@ Mais do que um catálogo, o Sakurami busca oferecer uma experiência delicada e 
 
 ## 🪻 Tecnologias utilizadas
 
-| Tecnologia | Utilização |
-|---|---|
-| PHP 8.4 | Linguagem de programação |
-| Laravel 12 | Framework principal |
-| MySQL | Banco de dados |
-| Blade | Sistema de templates |
-| HTML5 | Estrutura das páginas |
-| CSS3 | Estilização e identidade visual |
-| JavaScript | Interatividade |
-| Vite | Gerenciamento dos recursos front-end |
+- PHP 8.4
+- Laravel 12
+- MySQL
+- Blade
+- HTML5
+- CSS3
+- JavaScript
+- Vite
 
 ## 🌿 Estrutura do projeto
 
-O projeto segue a arquitetura MVC (Model-View-Controller), organizada em três partes principais:
+O projeto utiliza a arquitetura MVC (Model-View-Controller):
 
 - **Models:** responsáveis pela representação e interação com os dados.
 - **Views:** responsáveis pela interface apresentada ao usuário.
@@ -61,19 +59,17 @@ Também utiliza rotas, migrations, middlewares e arquivos de configuração pró
 
 ## 💻 Instalação e execução
 
-Para executar o Sakurami Flowers localmente, siga as instruções correspondentes ao seu sistema operacional.
-
 ### Pré-requisitos
 
-Antes de começar, é necessário ter:
+Antes de começar, é necessário ter instalado:
 
-- PHP 8.4 ou superior, com as extensões necessárias para Laravel.
+- PHP 8.4 ou superior.
 - Composer.
 - Node.js e NPM.
 - MySQL.
 - Git.
 
-No Windows, o XAMPP pode ser utilizado para disponibilizar o Apache e o MySQL.
+No Windows, o XAMPP pode ser utilizado para disponibilizar o MySQL.
 
 ### 🪟 Windows — PowerShell
 
@@ -83,7 +79,7 @@ No Windows, o XAMPP pode ser utilizado para disponibilizar o Apache e o MySQL.
 git clone https://github.com/luma0012/Sakurami_flowers.git
 ```
 
-**2. Acesse a pasta do projeto:**
+**2. Acesse a pasta:**
 
 ```powershell
 cd Sakurami_flowers
@@ -96,7 +92,7 @@ composer install
 npm install
 ```
 
-**4. Configure o arquivo de ambiente:**
+**4. Configure o ambiente:**
 
 ```powershell
 Copy-Item .env.example .env
@@ -110,7 +106,7 @@ php artisan key:generate
 
 **6. Configure o banco de dados:**
 
-Crie um banco de dados MySQL e atualize as informações no arquivo `.env`:
+Crie um banco de dados MySQL e configure o arquivo `.env`:
 
 ```env
 DB_CONNECTION=mysql
@@ -121,7 +117,7 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Os valores de usuário e senha devem corresponder à configuração do MySQL instalado.
+Ajuste as credenciais conforme sua instalação do MySQL.
 
 **7. Execute as migrations:**
 
@@ -147,11 +143,9 @@ npm.cmd run build
 php artisan serve
 ```
 
-Acesse no navegador:
+Acesse: http://127.0.0.1:8000
 
-`http://127.0.0.1:8000`
-
-Para trabalhar com o Vite em modo de desenvolvimento, abra outro terminal na pasta do projeto e execute:
+Para executar o Vite em modo de desenvolvimento, utilize outro terminal:
 
 ```powershell
 npm.cmd run dev
@@ -165,7 +159,7 @@ npm.cmd run dev
 git clone https://github.com/luma0012/Sakurami_flowers.git
 ```
 
-**2. Acesse a pasta do projeto:**
+**2. Acesse a pasta:**
 
 ```bash
 cd Sakurami_flowers
@@ -178,7 +172,7 @@ composer install
 npm install
 ```
 
-**4. Configure o arquivo de ambiente:**
+**4. Configure o ambiente:**
 
 ```bash
 cp .env.example .env
@@ -192,7 +186,7 @@ php artisan key:generate
 
 **6. Configure o banco de dados:**
 
-Crie um banco de dados MySQL e atualize as informações no arquivo `.env`:
+Crie um banco de dados MySQL e configure o arquivo `.env`:
 
 ```env
 DB_CONNECTION=mysql
@@ -203,7 +197,7 @@ DB_USERNAME=seu_usuario
 DB_PASSWORD=sua_senha
 ```
 
-Substitua os dados de exemplo pelas credenciais do seu MySQL.
+Substitua os dados pelas credenciais do seu MySQL.
 
 **7. Execute as migrations:**
 
@@ -217,7 +211,7 @@ php artisan migrate
 php artisan storage:link
 ```
 
-**9. Ajuste as permissões das pastas necessárias:**
+**9. Ajuste as permissões:**
 
 ```bash
 chmod -R 775 storage bootstrap/cache
@@ -235,11 +229,9 @@ npm run build
 php artisan serve
 ```
 
-Acesse no navegador:
+Acesse: http://127.0.0.1:8000
 
-`http://127.0.0.1:8000`
-
-Para trabalhar com o Vite em modo de desenvolvimento, abra outro terminal e execute:
+Para executar o Vite em modo de desenvolvimento:
 
 ```bash
 npm run dev
@@ -247,17 +239,26 @@ npm run dev
 
 ---
 
-## 🌺 Identificação da desenvolvedora
+## 🌺 Desenvolvedoras
 
-| Informação | Identificação |
-|---|---|
-| Desenvolvedora | **Luma Silva** |
-| Número | **31** |
-| Projeto | Sakurami Flowers |
-| Repositório | [Sakurami Flowers — GitHub](https://github.com/luma0012/Sakurami_flowers) |
+**Luma Melo da Silva — Nº 31**
+
+**Juliana Silveira Silva — Nº 26**
+
+Projeto acadêmico desenvolvido com Laravel.
 
 ## 🌸 Considerações finais
 
-O Sakurami Flowers é um projeto desenvolvido com o propósito de aplicar conhecimentos de desenvolvimento web, banco de dados e organização de aplicações utilizando Laravel.
+O Sakurami Flowers foi desenvolvido com o propósito de aplicar conhecimentos de desenvolvimento web, banco de dados e organização de aplicações utilizando Laravel.
 
-A construção do sistema também representa uma oportunidade de explorar a relação entre tecnologia, criatividade e natureza, transformando a ideia de um livro botânico em uma experiência digital.
+O projeto também representa uma oportunidade de explorar a relação entre tecnologia, criatividade e natureza, transformando a ideia de um livro botânico em uma experiência digital.
+
+---
+
+<div align="center">
+
+**Sakurami Flowers** 🌸
+
+*Tecnologia, natureza e criatividade em um só lugar.*
+
+</div>
