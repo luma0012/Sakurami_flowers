@@ -243,7 +243,7 @@ npm run dev
 
 **Luma Melo da Silva — Nº 31**
 
-**Juliana Silveira Silva — Nº 26**
+**Juliana Silveira Silva(Colaboradora) — Nº 26**
 
 Projeto acadêmico desenvolvido com Laravel.
 
